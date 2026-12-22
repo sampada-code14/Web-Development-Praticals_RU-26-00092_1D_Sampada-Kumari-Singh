@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+</head>
+
+<body>
+
+    <h1>TechFest 2027 - Registration</h1>
+    <p>
+        TechFest is our annual college event with coding, quiz and design competitions.
+        Fill in the form below to register. All fields marked * are required.
+    </p>
+    <hr>
+
+
+    <form>
+        
+        <label for="name">Full Name</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" placeholder="name@example.com" required><br><br>
+
+        <label for="phone">Phone Number</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="10 digit number" pattern="[0-9]{10}"
+            title="Enter exactly 10 digits" required><br><br>
+
+        <label for="dob">Date of Birth</label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+
+        <label for="category">Event Category </label><br>
+        <select id="category" name="category" required>
+            <option value="">-- Select an event --</option>
+            <option value="coding">Coding Contest</option>
+            <option value="quiz">Technical Quiz</option>
+            <option value="design">Web Design</option>
+        </select><br><br>
+
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the event terms and conditions</label><br><br>
+
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+
+</html>

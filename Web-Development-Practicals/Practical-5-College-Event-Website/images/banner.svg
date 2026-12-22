@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250">
+  <rect width="800" height="250" fill="#3a56a0"/>
+  <circle cx="100" cy="60" r="90" fill="#ffd166" opacity="0.35"/>
+  <circle cx="720" cy="210" r="110" fill="#ef476f" opacity="0.35"/>
+  <text x="400" y="125" font-family="Arial" font-size="60" fill="white" text-anchor="middle">TechFest 2027</text>
+  <text x="400" y="175" font-family="Arial" font-size="24" fill="white" text-anchor="middle">Code | Quiz | Create</text>
+</svg>
